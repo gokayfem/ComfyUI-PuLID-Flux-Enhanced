@@ -49,25 +49,3 @@ This is an experimental node. It can give enhanced result but I'm not promising 
 Please follow the comfyui instructions or https://github.com/balazik/ComfyUI-PuLID-Flux to enable usage.
 
 If you are just using SDXL pulid, you can use https://github.com/cubiq/PuLID_ComfyUI. Some of the installation instructions there may also help.
-
-## Citing this fork
-
-For the original work, please cite [sipie800/ComfyUI-PuLID-Flux-Enhanced](https://github.com/sipie800/ComfyUI-PuLID-Flux-Enhanced) and follow its citation instructions. This copy was forked from [XmYx/ComfyUI-PuLID-Flux-Enhanced](https://github.com/XmYx/ComfyUI-PuLID-Flux-Enhanced). Use the entry below to identify this fork.
-
-Fork maintained by [Gökay Aydoğan](https://www.researchgate.net/profile/Goekay-Aydogan-2) at [fal.ai](https://fal.ai) ([ORCID](https://orcid.org/0000-0002-2343-9433) · [gokay@fal.ai](mailto:gokay@fal.ai)).
-
-<details>
-<summary>📚 <i>BibTeX</i></summary>
-
-```bibtex
-@misc{aydogan2025comfyuipulidfluxenhanced,
-  author       = {{sipie800/ComfyUI-PuLID-Flux-Enhanced contributors} and Gökay Aydoğan},
-  title        = {{ComfyUI-PuLID-Flux-Enhanced (gokayfem fork of sipie800/ComfyUI-PuLID-Flux-Enhanced)}},
-  year         = {2025},
-  howpublished = {\url{https://github.com/gokayfem/ComfyUI-PuLID-Flux-Enhanced}},
-  note         = {GitHub fork of sipie800/ComfyUI-PuLID-Flux-Enhanced, maintained by gokayfem},
-  url          = {https://github.com/gokayfem/ComfyUI-PuLID-Flux-Enhanced}
-}
-```
-
-</details>
